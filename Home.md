@@ -1,11 +1,11 @@
-Подробная инструкция, как это всё развернуть на устройстве.
+## Подробная инструкция, как это всё развернуть на устройстве. Пока черновик.
 
 1. Скачиваете и устанавливаете Python 3 (скачивать с сайта https://www.python.org/downloads/ - там кнопка Download).
 Перед началом установки обязательно установите флажок "Add python.exe to PATH" и затем жмите "Install Now".
 
 2. Запускаете командную строку Windows (cmd.exe) и устанавливаете модули adafruit-ampy и esptool для Python, командами
-pip3 install adafruit-ampy
-pip3 install esptool
+`pip3 install adafruit-ampy`
+`pip3 install esptool`
 Эти модули понадобятся для заливки прошивок в ESP32.
 
 3. Подключите ESP32 к USB порту компа соответствующим кабелем. В Диспетчере Устройств Windows должно появиться новое устройство -
@@ -17,8 +17,8 @@ pip3 install esptool
 
 5. Откройте командную строку Windows в папке, где находится скачанная прошивка, и запустите следующие команды, вместо COM** укажите
 последовательный порт, определенный на шаге 3:
-esptool.py --chip esp32 --port COM** erase_flash
-esptool.py --chip esp32 --port COM** --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20240222-v1.22.2.bin
+`esptool.py --chip esp32 --port COM** erase_flash`
+`esptool.py --chip esp32 --port COM** --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20240222-v1.22.2.bin`
 
 Эти команды установят MicroPython на ESP32.
 
@@ -44,3 +44,8 @@ esptool.py --chip esp32 --port COM** --baud 460800 write_flash -z 0x1000 ESP32_G
 11. Ну а дальше браузером просто подключаемся к IP адресу и управляем повороткой. Или FTP клиентом заходим по этому же адресу
 в файловую систему и меняем файлы если нужно, к примеру, подредактировать конфигурацию (даже Проводник Windows работает как FTP клиент,
 просто нужно открыть в нем ftp://<IP адрес ESP32>.
+
+
+Схема подключения - черновик:
+
+![Схемаподключения](https://github.com/EU1KY/rotator/assets/1841648/ede17a06-b1f3-4699-89e4-5f4ccb5cf5f1)
