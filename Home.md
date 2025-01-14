@@ -21,9 +21,9 @@
 5. Откройте командную строку Windows в папке, где находится скачанная прошивка, и запустите следующие команды, вместо COM** укажите
 последовательный порт, определенный на шаге 3:
 
-`esptool.py --chip esp32 --port COM** erase_flash`
+`esptool --chip esp32 --port COM** erase_flash`
 
-`esptool.py --chip esp32 --port COM** --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20240222-v1.22.2.bin`
+`esptool --chip esp32 --port COM** --baud 460800 write_flash -z 0x1000 ESP32_GENERIC-20240222-v1.22.2.bin`
 
 Эти команды установят MicroPython на ESP32.
 
