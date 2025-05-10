@@ -41,8 +41,11 @@
 для работы этого скрипта:
 
 `cd azmap_gen`
+
 `python -m venv ./venv`
+
 `source ./venv/bin/activate`
+
 `pip install scipy numpy matplotlib basemap basemap-data-hires cartopy`
 
 Затем запустите генератор карты (например, для QTH докатора KO33jn):
